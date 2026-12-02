@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "供水工程设计服务采购商机"
+display_name_en: "Water Supply Engineering Design Service Procurement"
+short_description: "供水设计采购首页快查，区分独立设计、勘察设计与综合包，核验阶段成果资格费用，半年分析披露样本"
+description: "查询供水工程设计服务采购线索，区分水厂、输配水管网、泵站及二次供水的独立设计、勘察设计与综合包内含设计。默认供水主题加设计条件、全国近30天第1页；按需核验设计阶段成果、服务周期、资质业绩与费用口径。分析默认近6个月，披露样本限制，不把建设总投资、施工设备采购或EPC总额当独立设计商机与设计费。"
+default_prompt: "使用 $water-supply-engineering-design-service-procurement 查询供水工程设计服务采购商机，默认供水主题加设计条件、全国近30天第1页，区分独立设计勘察设计与综合包；按需核验阶段成果资格和费用，分析默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天供水工程设计服务采购商机，先展示第1页，区分水厂、管网、泵站和二次供水，标注独立设计、勘察设计与综合包内含。"
+- "核验我提供的供水设计采购公告，整理设计阶段成果、勘察及专项服务边界、周期、资质业绩和设计费口径，不补造资质等级或可投结论。"
+- "分析供水工程设计服务招中标情况，未指定时间时默认近6个月，分列工程对象、设计阶段和采购形式，说明样本覆盖、设计费与建设总投资边界，再考虑是否扩展历史范围。"
+examples_en:
+- "Find water supply engineering design service opportunities in Jiangsu from the past 30 days, starting with page one and distinguishing treatment plants, networks, pumping stations and secondary supply, with standalone design, survey-and-design and bundled-scope labels."
+- "Check my water supply design procurement notice for stated design stages and deliverables, survey and specialist service boundaries, timing, qualifications, experience and design fee definitions without inventing qualification grades or eligibility conclusions."
+- "Analyze water supply engineering design service tenders and awards, defaulting to the past six calendar months when unspecified, separating facility types, design stages and procurement forms, and disclosing sample coverage and the distinction between design fees and capital investment before offering a longer period."
+interface:
+  display_name: "供水工程设计服务采购商机"
+  short_description: "供水设计采购首页快查，区分独立设计、勘察设计与综合包，核验阶段成果资格费用，半年分析披露样本"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $water-supply-engineering-design-service-procurement 查询供水工程设计服务采购商机，默认供水主题加设计条件、全国近30天第1页，区分独立设计勘察设计与综合包；按需核验阶段成果资格和费用，分析默认近6个月并说明样本限制。"
